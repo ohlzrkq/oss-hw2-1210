@@ -19,6 +19,6 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name 단위 테스트
+      - name: 단위 테스트
         run: python -m unittest -v
   
